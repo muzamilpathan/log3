@@ -904,7 +904,7 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\e1166132\\desktop\\f955-x-09-02.a.doc",
+                "fullPath": "c:\\users\\ABCABCABC\\desktop\\f955-x-09-02.a.doc",
                 "mimeType": "doc"
               }
             },
@@ -1385,7 +1385,7 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\e1242624\\onedrive - example.org\\documents\\marine\\prezentacje\\2022 - prezentacja dla ABCABC\\ABCABC - ABCABC.pptx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\documents\\marine\\prezentacje\\2022 - prezentacja dla ABCABC\\ABCABC - ABCABC.pptx",
                 "mimeType": "pptx"
               }
             },
@@ -1403,7 +1403,7 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\e1242624\\onedrive - example.org\\documents\\marine\\prezentacje\\2022 - prezentacja dla ABCABC\\ABCABC - ABCABC.pptx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\documents\\marine\\prezentacje\\2022 - prezentacja dla ABCABC\\ABCABC - ABCABC.pptx",
                 "mimeType": "pptx"
               },
               "mac": [
@@ -1503,7 +1503,7 @@
               },
               "user": {
                 "companyName": "example.org",
-                "userid": "Pradeep.Nain"
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1534,7 +1534,7 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\pradeep.nain\\appdata\\local\\example.org\\edge\\user data\\default\\log.old",
+                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\example.org\\edge\\user data\\default\\log.old",
                 "mimeType": "old"
               },
               "hostname": "edge.example.org.com",
@@ -1642,7 +1642,7 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\e1242624\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\bnitijrsfn72z.t",
+                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\bnitijrsfn72z.t",
                 "mimeType": "t"
               }
             },
@@ -1660,7 +1660,7 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\e1242624\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\e_fkbthig7apcnfkfaegbadqfgd4edg5cw.r",
+                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\e_fkbthig7apcnfkfaegbadqfgd4edg5cw.r",
                 "mimeType": "r"
               },
               "mac": [
@@ -1743,7 +1743,7 @@
               },
               "user": {
                 "companyName": "ABCABCindustries, ltd.",
-                "userid": "TAYLBAR"
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1860,7 +1860,7 @@
               },
               "user": {
                 "companyName": "example.org",
-                "userid": "ANDRRUV"
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1873,7 +1873,7 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\andrruv\\onedrive - example.org\\planner\\planning\\backlog\\~$revision 11-01.tmp",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\planner\\planning\\backlog\\~$revision 11-01.tmp",
                 "mimeType": "tmp"
               }
             },
@@ -1891,14 +1891,14 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\andrruv\\onedrive - example.org\\planner\\planning\\backlog\\revision 11-01.xlsx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\planner\\planning\\backlog\\revision 11-01.xlsx",
                 "mimeType": "xlsx"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\abcab.EXE\" \"C:\\Users\\ANDRRUV\\onedrive - example.org\\PLANNER\\PLANNING\\INITIAL SCHEDULING\\IS1 11-02.xlsx\"",
+                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\abcab.EXE\" \"C:\\Users\\ABCABCABC\\onedrive - example.org\\PLANNER\\PLANNING\\INITIAL SCHEDULING\\IS1 11-02.xlsx\"",
                 "file": {
                   "fullPath": "c:\\program files\\example.org office\\root\\office16\\abcab.exe",
                   "md5": "11111111111111111111111111111111",
@@ -1997,7 +1997,7 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\e1000191802\\onedrive - example.org\\desktop\\ABCABC orders oct.xls",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\desktop\\ABCABC orders oct.xls",
                 "mimeType": "xls"
               }
             },
@@ -2174,10 +2174,10 @@
               "asset": {
                 "assetId": "MachineId:dev-00000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-CASSARM"
+                "hostname": "example.org\\USRSP-ABCABCABC"
               },
               "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-CASSARM",
+              "hostname": "example.org\\USRSP-ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -2187,7 +2187,7 @@
               },
               "user": {
                 "companyName": "example.org",
-                "userid": "CASSARM"
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -2722,7 +2722,7 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\e1427473\\onedrive - example.org\\ABCABC\\for research_updated_11.2.xlsx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\ABCABC\\for research_updated_11.2.xlsx",
                 "mimeType": "xlsx"
               }
             },
@@ -3045,7 +3045,7 @@
                   "labels": [
                     {
                       "key": "RecipientName_TO",
-                      "value": "ABCABC PE□A MONTEMAYOR"
+                      "value": "ABCABCABC"
                     }
                   ]
                 },
@@ -3116,14 +3116,14 @@
               "Machine Name": "100GABCABC",
               "OS": "Windows 10 Enterprise  (64-bit) [10.0.22000.0]",
               "Product Edition": "Professional",
-              "RecipientName_CC_10": "ABCABC ARTURO RIVERA ZALDIVAR",
+              "RecipientName_CC_10": "ABCABCABC",
               "RecipientName_CC_3": "ABCABC ABCABC",
-              "RecipientName_CC_4": "ABCABC Medrano",
+              "RecipientName_CC_4": "ABCABCABC",
               "RecipientName_CC_5": "ABCABC",
-              "RecipientName_CC_6": "ABCABC Lopez",
-              "RecipientName_CC_7": "ABC Segura",
-              "RecipientName_CC_8": "Eduardo Chirinos",
-              "RecipientName_CC_9": "ABCABC HERNAN MARIPAN MANQUILEF"
+              "RecipientName_CC_6": "ABCABCABC",
+              "RecipientName_CC_7": "ABCABCABC",
+              "RecipientName_CC_8": "ABCABCABC",
+              "RecipientName_CC_9": "ABCABCABC"
             },
             "metadata": {
               "eventTimestamp": "2025-03-11T21:52:23.907Z",
@@ -3172,7 +3172,7 @@
                     },
                     {
                       "key": "RecipientName_TO",
-                      "value": "ABCABC OSVALDO AGUILA CANTU"
+                      "value": "ABCABCABC"
                     }
                   ]
                 },
