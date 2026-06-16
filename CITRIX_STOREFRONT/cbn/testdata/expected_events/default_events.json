@@ -21,15 +21,15 @@
             },
             "intermediary": [
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -46,9 +46,9 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
@@ -56,22 +56,22 @@
                   "platform": "WINDOWS"
                 }
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -79,13 +79,13 @@
                   "creationTime": "2017-10-05T04:26:27.090Z"
                 },
                 "firstDiscoverTime": "2021-02-14T10:20:11.467Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastBootTime": "2020-01-23T19:58:21.773Z",
                 "lastDiscoverTime": "2021-01-26T19:25:54.943Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2012 R2"
                 },
@@ -95,7 +95,7 @@
               "group": {
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -129,7 +129,7 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
@@ -154,18 +154,18 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -182,30 +182,30 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "platformSoftware": {}
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -213,12 +213,12 @@
                   "creationTime": "2017-07-26T01:42:12.223Z"
                 },
                 "firstDiscoverTime": "2021-02-18T08:47:30.223Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastDiscoverTime": "2021-02-18T08:39:40.123Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2012 R2"
                 },
@@ -234,7 +234,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -268,7 +268,7 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
@@ -293,18 +293,18 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -320,29 +320,29 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ]
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -350,13 +350,13 @@
                   "creationTime": "2017-07-26T20:13:34.933Z"
                 },
                 "firstDiscoverTime": "2021-02-16T10:22:40.950Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastBootTime": "2017-07-26T20:51:49.260Z",
                 "lastDiscoverTime": "2021-02-16T10:17:26.393Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2012 R2"
                 },
@@ -372,7 +372,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -444,18 +444,18 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -472,30 +472,30 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "platformSoftware": {}
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -503,12 +503,12 @@
                   "creationTime": "2017-07-26T20:49:58.973Z"
                 },
                 "firstDiscoverTime": "2021-02-16T11:29:27.470Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastDiscoverTime": "2021-02-16T11:27:58.103Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2012 R2"
                 },
@@ -526,7 +526,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -560,7 +560,7 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
@@ -578,15 +578,15 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -602,29 +602,29 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ]
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -632,13 +632,13 @@
                   "creationTime": "2018-01-25T23:37:51.037Z"
                 },
                 "firstDiscoverTime": "2021-02-17T13:04:10.713Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastBootTime": "2018-07-21T14:16:12.250Z",
                 "lastDiscoverTime": "2021-02-17T13:02:04.093Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2012 R2"
                 },
@@ -653,7 +653,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -687,7 +687,7 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
@@ -698,18 +698,18 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -729,10 +729,10 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "application": "Kronos",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
@@ -740,22 +740,22 @@
                   "platform": "WINDOWS"
                 }
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -763,12 +763,12 @@
                   "creationTime": "2020-08-20T15:36:46.243Z"
                 },
                 "firstDiscoverTime": "2021-04-01T04:06:16.110Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastDiscoverTime": "2021-04-01T04:00:54.197Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2016"
                 },
@@ -782,7 +782,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -818,11 +818,11 @@
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -842,10 +842,10 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "application": "Internet Explorer",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
@@ -853,14 +853,14 @@
                   "platform": "WINDOWS"
                 }
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
@@ -870,12 +870,12 @@
                   "creationTime": "2020-07-02T20:09:26.187Z"
                 },
                 "firstDiscoverTime": "2021-04-02T04:02:40.123Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastDiscoverTime": "2021-04-02T04:00:40.810Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2016"
                 },
@@ -885,7 +885,7 @@
               "group": {
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -919,7 +919,7 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
@@ -930,18 +930,18 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -961,10 +961,10 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "application": "Internet Explorer",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
@@ -972,22 +972,22 @@
                   "platform": "WINDOWS"
                 }
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -995,12 +995,12 @@
                   "creationTime": "2018-01-10T03:12:26.110Z"
                 },
                 "firstDiscoverTime": "2021-03-30T05:21:46.400Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastDiscoverTime": "2021-04-02T07:18:01.743Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2012 R2"
                 },
@@ -1014,7 +1014,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -1044,7 +1044,7 @@
             },
             "intermediary": [
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
@@ -1062,21 +1062,21 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ]
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
@@ -1121,22 +1121,22 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -1156,10 +1156,10 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "application": "Kronos",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
@@ -1167,22 +1167,22 @@
                   "platform": "WINDOWS"
                 }
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -1190,12 +1190,12 @@
                   "creationTime": "2021-03-10T16:16:09.790Z"
                 },
                 "firstDiscoverTime": "2021-05-19T09:18:39.077Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastDiscoverTime": "2021-03-10T09:16:41.713Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2016"
                 },
@@ -1208,7 +1208,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -1242,7 +1242,7 @@
                   "emailAddresses": [
                     "user@example.com"
                   ],
-                  "userid": "Name-Placeholder"
+                  "userid": "ABC-ABC"
                 }
               },
               {
@@ -1267,18 +1267,18 @@
                 }
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "namespace": "StoreFront server"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Controller"
               },
               {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "namespace": "Hypervisor"
               }
             ],
@@ -1297,10 +1297,10 @@
               "sessionId": "token-placeholder"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "ABCABCABC",
               "application": "Kronos",
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "2.2.2.2"
                 ],
@@ -1308,22 +1308,22 @@
                   "platform": "WINDOWS"
                 }
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "2.2.2.2"
               ],
               "user": {
-                "companyName": "domain-placeholder",
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder",
+                "companyName": "ABCABCABC",
+                "userDisplayName": "ABC-ABC",
+                "userid": "ABC-ABC",
                 "windowsSid": "S-1-1-1-1"
               }
             },
             "src": {
               "asset": {
-                "hostname": "domain-placeholder"
+                "hostname": "ABCABCABC"
               },
-              "hostname": "domain-placeholder"
+              "hostname": "ABCABCABC"
             },
             "target": {
               "asset": {
@@ -1331,13 +1331,13 @@
                   "creationTime": "2021-03-01T03:12:14.883Z"
                 },
                 "firstDiscoverTime": "2021-06-13T10:06:46.377Z",
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ],
                 "lastBootTime": "2021-01-24T04:39:55.663Z",
                 "lastDiscoverTime": "2021-06-13T08:48:43.713Z",
-                "networkDomain": "hostname-placeholder",
+                "networkDomain": "hostABC-ABC",
                 "platformSoftware": {
                   "platformVersion": "Windows 2016"
                 },
@@ -1353,7 +1353,7 @@
                 ],
                 "productObjectId": "i-ABC123XYZ"
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ]
@@ -1370,8 +1370,7 @@
             "additional": {
               "Opcode": "Info",
               "OpcodeValue": "0",
-              "ThreadID": "0",
-              "X-Citrix-Via": "cva2.smartservice.de"
+              "ThreadID": "0"
             },
             "extensions": {
               "auth": {
@@ -1390,12 +1389,12 @@
             },
             "principal": {
               "asset": {
-                "hostname": "hostname-placeholder",
+                "hostname": "hostABC-ABC",
                 "ip": [
                   "1.1.1.1"
                 ]
               },
-              "hostname": "hostname-placeholder",
+              "hostname": "hostABC-ABC",
               "ip": [
                 "1.1.1.1"
               ],

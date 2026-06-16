@@ -13,7 +13,7 @@
               "eventTimestamp": "2024-05-29T20:11:36Z",
               "eventType": "USER_LOGIN",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "Session.Logon",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Windows",
@@ -56,9 +56,9 @@
             "intermediary": [
               {
                 "asset": {
-                  "hostname": "hostname-placeholder"
+                  "hostname": "hostABCABCABC"
                 },
-                "hostname": "hostname-placeholder"
+                "hostname": "hostABCABCABC"
               }
             ],
             "metadata": {
@@ -66,7 +66,7 @@
               "eventTimestamp": "2024-05-29T20:10:15Z",
               "eventType": "USER_LOGIN",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "Session.Logon",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Windows",
@@ -102,8 +102,8 @@
                 "emailAddresses": [
                   "user@example.com"
                 ],
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder"
+                "userDisplayName": "ABCABCABC",
+                "userid": "ABCABCABC"
               }
             }
           }
@@ -120,9 +120,9 @@
               "eventTimestamp": "2024-05-29T20:11:25Z",
               "eventType": "USER_UNCATEGORIZED",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productName": "Citrix Virtual Apps and Desktops",
-              "urlBackToProduct": "https://example.org/user/token-placeholder",
+              "urlBackToProduct": "https://ABCABCABC/user/token-placeholder",
               "vendorName": "CITRIX_ANALYTICS"
             },
             "principal": {
@@ -171,7 +171,7 @@
               "eventTimestamp": "2024-05-29T19:59:59Z",
               "eventType": "USER_UNCATEGORIZED",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "vendorName": "CITRIX_ANALYTICS"
             },
             "principal": {
@@ -210,7 +210,7 @@
               "eventTimestamp": "2024-05-31T00:52:19Z",
               "eventType": "USER_LOGIN",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "Account.Logon",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Citrix Virtual Apps and Desktops",
@@ -239,7 +239,7 @@
             },
             "target": {
               "user": {
-                "userid": "Name-Placeholder"
+                "userid": "ABCABCABC"
               }
             }
           }
@@ -254,9 +254,9 @@
             "intermediary": [
               {
                 "asset": {
-                  "hostname": "hostname-placeholder"
+                  "hostname": "hostABCABCABC"
                 },
-                "hostname": "hostname-placeholder"
+                "hostname": "hostABCABCABC"
               }
             ],
             "metadata": {
@@ -264,7 +264,7 @@
               "eventTimestamp": "2024-05-29T20:12:58Z",
               "eventType": "USER_RESOURCE_ACCESS",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "Printing",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Citrix Virtual Apps and Desktops",
@@ -293,13 +293,13 @@
                 "emailAddresses": [
                   "user@example.com"
                 ],
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder"
+                "userDisplayName": "ABCABCABC",
+                "userid": "ABCABCABC"
               }
             },
             "target": {
               "resource": {
-                "name": "Office Printer"
+                "name": "ABCABCABC"
               }
             }
           }
@@ -319,7 +319,7 @@
               "eventTimestamp": "2024-05-30T21:14:47Z",
               "eventType": "GENERIC_EVENT",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "Session.End",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Citrix Virtual Apps and Desktops",
@@ -337,9 +337,9 @@
             "intermediary": [
               {
                 "asset": {
-                  "hostname": "hostname-placeholder"
+                  "hostname": "hostABCABCABC"
                 },
-                "hostname": "hostname-placeholder"
+                "hostname": "hostABCABCABC"
               }
             ],
             "metadata": {
@@ -347,7 +347,7 @@
               "eventTimestamp": "2024-05-31T05:07:42Z",
               "eventType": "PROCESS_LAUNCH",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "App.Start",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Citrix Virtual Apps and Desktops",
@@ -376,16 +376,16 @@
                 "emailAddresses": [
                   "user@example.com"
                 ],
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder"
+                "userDisplayName": "ABCABCABC",
+                "userid": "ABCABCABC"
               }
             },
             "target": {
-              "application": "Kronos-7",
+              "application": "ABC-ABC",
               "process": {
                 "file": {
                   "names": [
-                    "Kronos-7"
+                    "ABC-ABC"
                   ]
                 }
               }
@@ -402,9 +402,9 @@
             "intermediary": [
               {
                 "asset": {
-                  "hostname": "hostname-placeholder"
+                  "hostname": "hostABCABCABC"
                 },
-                "hostname": "hostname-placeholder"
+                "hostname": "hostABCABCABC"
               }
             ],
             "metadata": {
@@ -412,7 +412,7 @@
               "eventTimestamp": "2024-06-04T21:16:26Z",
               "eventType": "PROCESS_TERMINATION",
               "logType": "CITRIX_ANALYTICS",
-              "productDeploymentId": "t-00000000",
+              "productDeploymentId": "ABCABCABC",
               "productEventType": "App.End",
               "productLogId": "1111111-11aa-11aa-bbaa-110aa0111111",
               "productName": "Citrix Virtual Apps and Desktops",
@@ -438,8 +438,8 @@
               "platformPatchLevel": "19045",
               "platformVersion": "22H2",
               "user": {
-                "userDisplayName": "Name-Placeholder",
-                "userid": "Name-Placeholder"
+                "userDisplayName": "ABCABCABC",
+                "userid": "ABCABCABC"
               }
             },
             "target": {

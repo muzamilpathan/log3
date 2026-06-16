@@ -24,12 +24,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abcab",
+              "description": "ABC.ABC abcab",
               "eventTimestamp": "2022-11-02T21:40:57Z",
               "eventType": "FILE_UNCATEGORIZED",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org office",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC office",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -37,8 +37,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -48,18 +48,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "kbg40zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\BG8F2F3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\BG8F2F3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abcab.exe",
                 "parentProcess": {
@@ -68,8 +68,8 @@
                 "pid": "9548"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "Name-Placeholder"
+                "companyName": "ABC.ABC",
+                "userid": "ABC-ABC"
               }
             },
             "securityResult": [
@@ -82,17 +82,17 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\onedrive - example.org\\Name-Placeholder\\desktop\\final control\\fy23\\po2fy23\\f23p01 backlog prm_consolidated backlog_formula -vp_ Name-Placeholder.xlsb",
+                "fullPath": "c:\\users\\ABC-ABC\\onedrive - ABC.ABC\\ABC-ABC\\desktop\\final control\\fy23\\po2fy23\\f23p01 backlog prm_consolidated backlog_formula -vp_ ABC-ABC.xlsb",
                 "mimeType": "xlsb"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "kbg40zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -100,16 +100,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\onedrive - example.org\\Name-Placeholder\\desktop\\final control\\fy23\\po2fy23\\f23p01 backlog prm_consolidated backlog_formula -vp_ Name-Placeholder.xlsb",
+                "fullPath": "c:\\users\\ABC-ABC\\onedrive - ABC.ABC\\ABC-ABC\\desktop\\final control\\fy23\\po2fy23\\f23p01 backlog prm_consolidated backlog_formula -vp_ ABC-ABC.xlsb",
                 "mimeType": "xlsb"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abcab.EXE\" \"C:\\Users\\Name-Placeholder\\AppData\\Local\\example.org\\Windows\\INetCache\\Content.abclook\\QUHKTRBH\\DW Internal Backlog MEA (00D).xls\"",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abcab.EXE\" \"C:\\Users\\ABC-ABC\\AppData\\Local\\ABC.ABC\\Windows\\INetCache\\Content.abclook\\QUHKTRBH\\DW Internal Backlog MEA (00D).xls\"",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abcab.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abcab.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -152,12 +152,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org edge",
+              "description": "ABC.ABC edge",
               "eventTimestamp": "2022-11-02T21:26:27Z",
               "eventType": "NETWORK_HTTP",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org edge",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC edge",
               "productVersion": "102.0.1245.44",
               "vendorName": "DigitalGuardian"
             },
@@ -167,8 +167,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2011",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2011",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -178,15 +178,15 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-Name-Placeholder",
+                "hostname": "ABC.ABC\\ABCABCABC",
                 "ip": [
                   "1.1.1.1"
                 ]
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-Name-Placeholder",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "ip": [
                 "1.1.1.1"
               ],
@@ -199,8 +199,8 @@
                 "pid": "13460"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "Name-Placeholder"
+                "companyName": "ABC.ABC",
+                "userid": "ABC-ABC"
               }
             },
             "securityResult": [
@@ -213,37 +213,37 @@
             ],
             "src": {
               "file": {
-                "fullPath": "https://ntp.example.com/edge/ntp/service-worker.js",
+                "fullPath": "https://ABC.ABC/edge/ntp/service-worker.js",
                 "mimeType": "js"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "ABCABC ssd pm871b m.2 2280 256gb",
-                    "serialNumber": "s3u0na0k915446"
+                    "serialNumber": "ABCABCABC"
                   }
                 ],
-                "hostname": "ntp.example.com",
+                "hostname": "ABC.ABC",
                 "mac": [
                   "00:00:00:00:00:00"
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\appdata\\local\\example.org\\edge\\user data\\default\\optimization_guide_model_metadata_store\\log.old",
+                "fullPath": "c:\\users\\ABC-ABC\\appdata\\local\\ABC.ABC\\edge\\user data\\default\\optimization_guide_model_metadata_store\\log.old",
                 "mimeType": "old"
               },
-              "hostname": "ntp.example.com",
+              "hostname": "ABC.ABC",
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "port": 443,
               "process": {
-                "commandLine": "\"C:\\Program Files (x86)\\example.org\\Edge\\Application\\msedge.exe\" --profile-directory=Default",
+                "commandLine": "\"C:\\Program Files (x86)\\ABC.ABC\\Edge\\Application\\msedge.exe\" --profile-directory=Default",
                 "file": {
-                  "fullPath": "c:\\program files (x86)\\example.org\\edge\\application\\msedge.exe",
+                  "fullPath": "c:\\program files (x86)\\ABC.ABC\\edge\\application\\msedge.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -282,12 +282,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:23:42Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -295,8 +295,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -306,12 +306,12 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-DARBHER"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-DARBHER",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -320,8 +320,8 @@
                 "pid": "14304"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -334,12 +334,12 @@
             ],
             "src": {
               "file": {
-                "fullPath": "\\\\painestorage\\marketing\\controlled - customer data\\ABCABC\\ABCABC action items\\ABCABC action register (102622) post meeting.xlsx",
+                "fullPath": "\\\\ABCABCABC\\marketing\\controlled - customer data\\ABCABC\\ABCABC action items\\ABCABC action register (102622) post meeting.xlsx",
                 "mimeType": "xlsx"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "mac": [
                   "00:00:00:00:00:00"
@@ -353,9 +353,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -390,12 +390,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:22:29Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -412,8 +412,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -423,18 +423,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "kbg50zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\USRSP-RAYARUS"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-RAYARUS",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -443,8 +443,8 @@
                 "pid": "21992"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -461,7 +461,7 @@
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hostname": "abclook",
                 "mac": [
@@ -473,9 +473,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -514,12 +514,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:22:12Z",
               "eventType": "FILE_COPY",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -527,8 +527,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -538,18 +538,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "pc sn530 nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\PHCORPL77BD3J3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\PHCORPL77BD3J3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -558,8 +558,8 @@
                 "pid": "10860"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "Name-Placeholder"
+                "companyName": "ABC.ABC",
+                "userid": "ABC-ABC"
               }
             },
             "securityResult": [
@@ -572,17 +572,17 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\appdata\\local\\example.org\\windows\\inetcache\\content.abclook\\sdix1hm7\\po# p104168 (005).pdf",
+                "fullPath": "c:\\users\\ABC-ABC\\appdata\\local\\ABC.ABC\\windows\\inetcache\\content.abclook\\sdix1hm7\\po# p104168 (005).pdf",
                 "mimeType": "pdf"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "pc sn530 nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -590,16 +590,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\appdata\\local\\temp\\tmpb289.pdf",
+                "fullPath": "c:\\users\\ABC-ABC\\appdata\\local\\temp\\tmpb289.pdf",
                 "mimeType": "pdf"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -634,12 +634,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:44:15Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -656,8 +656,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -667,18 +667,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "pc sn530 nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\USRFD-HCKG5M3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRFD-HCKG5M3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -687,8 +687,8 @@
                 "pid": "6288"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -705,7 +705,7 @@
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hostname": "abclook",
                 "mac": [
@@ -717,9 +717,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -754,8 +754,8 @@
               "eventTimestamp": "2022-11-02T21:47:01Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2130",
               "vendorName": "DigitalGuardian"
             },
@@ -764,18 +764,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USMTNL-9V9N8Y2"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USMTNL-9V9N8Y2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "ntoskrnl.exe",
                 "pid": "4"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "SYSTEM"
               }
             },
@@ -792,7 +792,7 @@
                 "mimeType": "exe"
               },
               "resource": {
-                "id": "GUID:dev-00000000"
+                "id": "GUID:ABC-0000000"
               }
             },
             "target": {
@@ -846,12 +846,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abcab",
+              "description": "ABC.ABC abcab",
               "eventTimestamp": "2022-11-02T21:23:08Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org office",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC office",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -859,8 +859,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -870,18 +870,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "cl4-3d256-q11 nvme ssstc 256gb",
-                    "serialNumber": "38f6_0156_3159_8dc6."
+                    "serialNumber": "ABCABCABC"
                   }
                 ],
-                "hostname": "example.org\\USRNOLH30HQL3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRNOLH30HQL3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abcab.exe",
                 "parentProcess": {
@@ -890,8 +890,8 @@
                 "pid": "17140"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -909,7 +909,7 @@
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "mac": [
                   "00:00:00:00:00:00"
@@ -922,9 +922,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\abcab.EXE\" \"J:\\Secure\\EHS\\Safety\\Old Safety Files\\2009 Audit\\Reno CAP site status report 7-21.xlsm\"",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\Root\\Office16\\abcab.EXE\" \"J:\\Secure\\EHS\\Safety\\Old Safety Files\\2009 Audit\\Reno CAP site status report 7-21.xlsm\"",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abcab.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abcab.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -963,12 +963,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abcab",
+              "description": "ABC.ABC abcab",
               "eventTimestamp": "2022-11-02T21:17:30Z",
               "eventType": "FILE_MOVE",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org office",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC office",
               "productVersion": "16.0.15601.20230",
               "vendorName": "DigitalGuardian"
             },
@@ -976,8 +976,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -987,7 +987,7 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
@@ -995,10 +995,10 @@
                     "serialNumber": "56"
                   }
                 ],
-                "hostname": "example.org\\USBOU1-LCNORRI2"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USBOU1-LCNORRI2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abcab.exe",
                 "parentProcess": {
@@ -1007,8 +1007,8 @@
                 "pid": "5172"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "Name-Placeholder"
+                "companyName": "ABC.ABC",
+                "userid": "ABC-ABC"
               }
             },
             "securityResult": [
@@ -1021,12 +1021,12 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\frfxbuboeydaaafycohketfebhaiagdi\\e_gbbkg6anaag3hvceeeekhjhabvd2hucl.r",
+                "fullPath": "c:\\users\\ABC-ABC\\appdata\\local\\ABC.ABC\\office\\16.0\\officefilecache\\0\\0\\frfxbuboeydaaafycohketfebhaiagdi\\e_gbbkg6anaag3hvceeeekhjhabvd2hucl.r",
                 "mimeType": "r"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
@@ -1039,16 +1039,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\c0h8vvj2g150a.removed\\e_gbbkg6anaag3hvceeeekhjhabvd2hucl.r",
+                "fullPath": "c:\\users\\ABC-ABC\\appdata\\local\\ABC.ABC\\office\\16.0\\officefilecache\\c0h8vvj2g150a.removed\\e_gbbkg6anaag3hvceeeekhjhabvd2hucl.r",
                 "mimeType": "r"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abcab.EXE\" https://example.org.sharepoint.com/sites/AutoSolFLOW/it/Configuration%20Management/Systems/Network/Application%20and%20Technical%20Architecture/IPSpreadsheet.xlsx",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abcab.EXE\" https://ABC.ABC.sharepoint.com/sites/AutoSolFLOW/it/Configuration%20Management/Systems/Network/Application%20and%20Technical%20Architecture/IPSpreadsheet.xlsx",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abcab.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abcab.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1083,12 +1083,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:11:53Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -1105,8 +1105,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -1116,18 +1116,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "sk hynix sc311 sata 256gb",
-                    "serialNumber": "SN-PLACEHOLDER"
+                    "serialNumber": "ABCABCABC"
                   }
                 ],
-                "hostname": "example.org\\USCLY-CRXJTQ2"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USCLY-CRXJTQ2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -1136,8 +1136,8 @@
                 "pid": "6416"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1154,7 +1154,7 @@
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hostname": "abclook",
                 "mac": [
@@ -1166,9 +1166,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1203,12 +1203,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:37:21Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -1225,8 +1225,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -1236,7 +1236,7 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
@@ -1244,10 +1244,10 @@
                     "serialNumber": "ace4_2e81_7011_31fe."
                   }
                 ],
-                "hostname": "example.org\\USRSP-IT2"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-IT2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -1256,8 +1256,8 @@
                 "pid": "12836"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1274,7 +1274,7 @@
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hostname": "abclook",
                 "mac": [
@@ -1286,9 +1286,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1327,12 +1327,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org powerpoint",
+              "description": "ABC.ABC powerpoint",
               "eventTimestamp": "2022-11-02T21:24:45Z",
               "eventType": "FILE_UNCATEGORIZED",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org office",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC office",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -1340,8 +1340,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -1351,18 +1351,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "kbg50zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\JT4ZSQ3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\JT4ZSQ3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "powerpnt.exe",
                 "parentProcess": {
@@ -1371,8 +1371,8 @@
                 "pid": "21508"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1385,17 +1385,17 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\documents\\marine\\prezentacje\\2022 - prezentacja dla ABCABC\\ABCABC - ABCABC.pptx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - ABC.ABC\\documents\\marine\\prezentacje\\2022 - ABCABC dla ABCABC\\ABCABC - ABCABC.pptx",
                 "mimeType": "pptx"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "kbg50zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -1403,16 +1403,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\documents\\marine\\prezentacje\\2022 - prezentacja dla ABCABC\\ABCABC - ABCABC.pptx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - ABC.ABC\\documents\\marine\\prezentacje\\2022 - ABCABC dla ABCABC\\ABCABC - ABCABC.pptx",
                 "mimeType": "pptx"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\POWERPNT.EXE\" \"C:\\Users\\EID-XXXXX\\onedrive - example.org\\Documents\\MARINE\\Prezentacje\\2022 - Prezentacja dla ABCABC\\ABCABC - ABCABC.pptx\" /ou \"\"",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\Root\\Office16\\POWERPNT.EXE\" \"C:\\Users\\ABCABCABC\\onedrive - ABC.ABC\\Documents\\MARINE\\Prezentacje\\2022 - ABCABC dla ABCABC\\ABCABC - ABCABC.pptx\" /ou \"\"",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\powerpnt.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\powerpnt.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1455,12 +1455,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org edge",
+              "description": "ABC.ABC edge",
               "eventTimestamp": "2022-11-02T21:25:43Z",
               "eventType": "NETWORK_HTTP",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org edge",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC edge",
               "productVersion": "104.0.1293.54",
               "vendorName": "DigitalGuardian"
             },
@@ -1470,8 +1470,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2011",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2011",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -1481,15 +1481,15 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\HBQD2X2",
+                "hostname": "ABC.ABC\\ABCABCABC",
                 "ip": [
                   "1.1.1.1"
                 ]
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\HBQD2X2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "ip": [
                 "1.1.1.1"
               ],
@@ -1502,7 +1502,7 @@
                 "pid": "18640"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "ABCABCABC"
               }
             },
@@ -1516,36 +1516,36 @@
             ],
             "src": {
               "file": {
-                "fullPath": "https://edge.example.org.com/neededge/v1"
+                "fullPath": "https://edge.ABC.ABC.com/neededge/v1"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "sandisk x600 m.2 2280 sata 256gb",
-                    "serialNumber": "1839d2802182"
+                    "serialNumber": "ABCABCABC"
                   }
                 ],
-                "hostname": "edge.example.org.com",
+                "hostname": "edge.ABC.ABC.com",
                 "mac": [
                   "00:00:00:00:00:00"
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\example.org\\edge\\user data\\default\\log.old",
+                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\ABC.ABC\\edge\\user data\\default\\log.old",
                 "mimeType": "old"
               },
-              "hostname": "edge.example.org.com",
+              "hostname": "edge.ABC.ABC.com",
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "port": 443,
               "process": {
-                "commandLine": "\"C:\\Program Files (x86)\\example.org\\Edge\\Application\\msedge.exe\" --no-startup-window /prefetch:5",
+                "commandLine": "\"C:\\Program Files (x86)\\ABC.ABC\\Edge\\Application\\msedge.exe\" --no-startup-window /prefetch:5",
                 "file": {
-                  "fullPath": "c:\\program files (x86)\\example.org\\edge\\application\\msedge.exe",
+                  "fullPath": "c:\\program files (x86)\\ABC.ABC\\edge\\application\\msedge.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1584,12 +1584,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org powerpoint",
+              "description": "ABC.ABC powerpoint",
               "eventTimestamp": "2022-11-02T21:33:54Z",
               "eventType": "FILE_MOVE",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org office",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC office",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -1597,8 +1597,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -1608,18 +1608,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "kbg50zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\JT4ZSQ3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\JT4ZSQ3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "powerpnt.exe",
                 "parentProcess": {
@@ -1628,8 +1628,8 @@
                 "pid": "21508"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1642,17 +1642,17 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\bnitijrsfn72z.t",
+                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\ABC.ABC\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\bnitijrsfn72z.t",
                 "mimeType": "t"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "kbg50zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -1660,16 +1660,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\example.org\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\e_fkbthig7apcnfkfaegbadqfgd4edg5cw.r",
+                "fullPath": "c:\\users\\ABCABCABC\\appdata\\local\\ABC.ABC\\office\\16.0\\officefilecache\\0\\0\\dzfocnfkfsd2haetcagihrcchofrelf2\\e_fkbthig7apcnfkfaegbadqfgd4edg5cw.r",
                 "mimeType": "r"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\POWERPNT.EXE\" \"C:\\Users\\EID-XXXXX\\onedrive - example.org\\Documents\\MARINE\\Prezentacje\\2022 - Prezentacja dla ABCABC\\ABCABC - ABCABC.pptx\" /ou \"\"",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\Root\\Office16\\POWERPNT.EXE\" \"C:\\Users\\ABCABCABC\\onedrive - ABC.ABC\\Documents\\MARINE\\Prezentacje\\2022 - ABCABC dla ABCABC\\ABCABC - ABCABC.pptx\" /ou \"\"",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\powerpnt.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\powerpnt.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1708,7 +1708,7 @@
               "eventTimestamp": "2022-11-02T21:15:11Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
+              "productLogId": "ABC-0000000",
               "productName": "p-touch editor",
               "productVersion": "5.2.014",
               "vendorName": "DigitalGuardian"
@@ -1728,12 +1728,12 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-QAFINAL2"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-QAFINAL2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "ptedit52.exe",
                 "parentProcess": {
@@ -1756,15 +1756,15 @@
             ],
             "src": {
               "file": {
-                "fullPath": "\\\\painestorage\\operations\\production\\shipping\\customer shipping labels\\ABCABC tech - rosharon with sn.lbx",
+                "fullPath": "\\\\ABCABCABC\\operations\\production\\shipping\\customer shipping labels\\ABCABC tech - rosharon with sn.lbx",
                 "mimeType": "lbx"
               },
               "resource": {
-                "name": "ABCABCql-700"
+                "name": "ABCABCABC"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "mac": [
                   "00:00:00:00:00:00"
@@ -1774,7 +1774,7 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\PROGRA~2\\ABCABC\\Ptedit52\\ptedit52.exe\" \"\\\\Painestorage\\Operations\\Production\\Shipping\\Customer Shipping Labels\\ABCABC Tech - Rosharon with SN.lbx\"",
+                "commandLine": "\"C:\\PROGRA~2\\ABCABC\\Ptedit52\\ptedit52.exe\" \"\\\\ABCABCABC\\Operations\\Production\\Shipping\\Customer Shipping Labels\\ABCABC Tech - Rosharon with SN.lbx\"",
                 "file": {
                   "fullPath": "c:\\program files (x86)\\ABCABC\\ptedit52\\ptedit52.exe",
                   "md5": "11111111111111111111111111111111",
@@ -1815,12 +1815,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abcab",
+              "description": "ABC.ABC abcab",
               "eventTimestamp": "2022-11-02T21:51:12Z",
               "eventType": "FILE_MOVE",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org office",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC office",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -1828,8 +1828,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -1839,7 +1839,7 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
@@ -1847,10 +1847,10 @@
                     "serialNumber": "66"
                   }
                 ],
-                "hostname": "example.org\\9R45LR3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\9R45LR3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abcab.exe",
                 "parentProcess": {
@@ -1859,7 +1859,7 @@
                 "pid": "3400"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "ABCABCABC"
               }
             },
@@ -1873,12 +1873,12 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\planner\\planning\\backlog\\~$revision 11-01.tmp",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - ABC.ABC\\planner\\planning\\backlog\\~$revision 11-01.tmp",
                 "mimeType": "tmp"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
@@ -1891,16 +1891,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\planner\\planning\\backlog\\revision 11-01.xlsx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - ABC.ABC\\planner\\planning\\backlog\\revision 11-01.xlsx",
                 "mimeType": "xlsx"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\abcab.EXE\" \"C:\\Users\\ABCABCABC\\onedrive - example.org\\PLANNER\\PLANNING\\INITIAL SCHEDULING\\IS1 11-02.xlsx\"",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\Root\\Office16\\abcab.EXE\" \"C:\\Users\\ABCABCABC\\onedrive - ABC.ABC\\PLANNER\\PLANNING\\INITIAL SCHEDULING\\IS1 11-02.xlsx\"",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abcab.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abcab.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -1943,8 +1943,8 @@
               "eventTimestamp": "2022-11-02T21:25:23Z",
               "eventType": "FILE_UNCATEGORIZED",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2075",
               "vendorName": "DigitalGuardian"
             },
@@ -1952,8 +1952,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Windows Production PCA 2011",
-                    "subject": "example.org Windows"
+                    "issuer": "ABC.ABC Windows Production PCA 2011",
+                    "subject": "ABC.ABC Windows"
                   }
                 }
               }
@@ -1963,18 +1963,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "pc sn530 nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\USRFD-HCKG5M3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRFD-HCKG5M3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "explorer.exe",
                 "parentProcess": {
@@ -1983,8 +1983,8 @@
                 "pid": "13152"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -1997,17 +1997,17 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\desktop\\ABCABC orders oct.xls",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - ABC.ABC\\desktop\\ABCABC orders oct.xls",
                 "mimeType": "xls"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "pc sn530 nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -2015,7 +2015,7 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\$recycle.bin\\s-1-5-21-1417001333-1682526488-839522115-1633372\\$rftn2vn.xls",
+                "fullPath": "c:\\$recycle.bin\\s-1-1-11-1111111111-1111111111-111111111-1111111\\$rftn2vn.xls",
                 "mimeType": "xls"
               },
               "mac": [
@@ -2059,8 +2059,8 @@
               "eventTimestamp": "2022-11-02T21:19:43Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2130",
               "vendorName": "DigitalGuardian"
             },
@@ -2069,18 +2069,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-QAFINAL3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-QAFINAL3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "ntoskrnl.exe",
                 "pid": "4"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "SYSTEM"
               }
             },
@@ -2094,7 +2094,7 @@
             ],
             "src": {
               "resource": {
-                "id": "GUID:dev-00000000"
+                "id": "GUID:ABC-0000000"
               }
             },
             "target": {
@@ -2148,12 +2148,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:24:08Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -2161,8 +2161,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -2172,12 +2172,12 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-ABCABCABC"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-ABCABCABC",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -2186,7 +2186,7 @@
                 "pid": "20312"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "ABCABCABC"
               }
             },
@@ -2200,12 +2200,12 @@
             ],
             "src": {
               "file": {
-                "fullPath": "\\\\painestorage\\engineering\\firmware development\\python tools\\plot more data than abcab can handle\\v01.02 - for can gordon testing file\\02-press.png",
+                "fullPath": "\\\\ABCABCABC\\engineering\\firmware development\\python tools\\plot more data than abcab can handle\\ABCABCABC - for ABCABCABC testing file\\02-press.png",
                 "mimeType": "png"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hostname": "abclook",
                 "mac": [
@@ -2217,9 +2217,9 @@
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\Root\\Office16\\abclook.EXE\" -Embedding",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\Root\\Office16\\abclook.EXE\" -Embedding",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -2257,8 +2257,8 @@
               "eventTimestamp": "2022-11-02T21:46:36Z",
               "eventType": "USER_LOGOUT",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2075",
               "vendorName": "DigitalGuardian"
             },
@@ -2266,8 +2266,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Windows Production PCA 2011",
-                    "subject": "example.org Windows"
+                    "issuer": "ABC.ABC Windows Production PCA 2011",
+                    "subject": "ABC.ABC Windows"
                   }
                 }
               }
@@ -2277,12 +2277,12 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRFD-HCKG5M3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRFD-HCKG5M3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "winlogon.exe",
                 "parentProcess": {
@@ -2291,8 +2291,8 @@
                 "pid": "1604"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -2355,12 +2355,12 @@
               }
             ],
             "metadata": {
-              "description": "example.org abclook",
+              "description": "ABC.ABC abclook",
               "eventTimestamp": "2022-11-02T21:18:20Z",
               "eventType": "FILE_UNCATEGORIZED",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org abclook",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC abclook",
               "productVersion": "16.0.14931.20660",
               "vendorName": "DigitalGuardian"
             },
@@ -2368,8 +2368,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Code Signing PCA 2010",
-                    "subject": "example.org"
+                    "issuer": "ABC.ABC Code Signing PCA 2010",
+                    "subject": "ABC.ABC"
                   }
                 }
               }
@@ -2379,12 +2379,12 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\PHCORPL77BD3J3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\PHCORPL77BD3J3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "abclook.exe",
                 "parentProcess": {
@@ -2393,8 +2393,8 @@
                 "pid": "10860"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "Name-Placeholder"
+                "companyName": "ABC.ABC",
+                "userid": "ABC-ABC"
               }
             },
             "securityResult": [
@@ -2411,12 +2411,12 @@
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "pc sn530 nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -2424,16 +2424,16 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\users\\Name-Placeholder\\onedrive - example.org\\documents\\filenet\\external new po# p104168.msg",
+                "fullPath": "c:\\users\\ABC-ABC\\onedrive - ABC.ABC\\documents\\filenet\\external new po# p104168.msg",
                 "mimeType": "msg"
               },
               "mac": [
                 "00:00:00:00:00:00"
               ],
               "process": {
-                "commandLine": "\"C:\\Program Files\\example.org Office\\root\\Office16\\abclook.EXE\" ",
+                "commandLine": "\"C:\\Program Files\\ABC.ABC Office\\root\\Office16\\abclook.EXE\" ",
                 "file": {
-                  "fullPath": "c:\\program files\\example.org office\\root\\office16\\abclook.exe",
+                  "fullPath": "c:\\program files\\ABC.ABC office\\root\\office16\\abclook.exe",
                   "md5": "11111111111111111111111111111111",
                   "mimeType": "exe",
                   "sha1": "11aa1a111aa1aa11aaa1a111111a111aaa1aa11a1111",
@@ -2471,8 +2471,8 @@
               "eventTimestamp": "2022-11-02T21:47:59Z",
               "eventType": "USER_LOGIN",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.1865",
               "vendorName": "DigitalGuardian"
             },
@@ -2480,8 +2480,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Windows Production PCA 2011",
-                    "subject": "example.org Windows"
+                    "issuer": "ABC.ABC Windows Production PCA 2011",
+                    "subject": "ABC.ABC Windows"
                   }
                 }
               }
@@ -2491,12 +2491,12 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-LEOSTEW"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-LEOSTEW",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "winlogon.exe",
                 "parentProcess": {
@@ -2505,8 +2505,8 @@
                 "pid": "14632"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -2565,8 +2565,8 @@
               "eventTimestamp": "2022-11-02T21:26:07Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.1889",
               "vendorName": "DigitalGuardian"
             },
@@ -2574,8 +2574,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Windows Production PCA 2011",
-                    "subject": "example.org Windows"
+                    "issuer": "ABC.ABC Windows Production PCA 2011",
+                    "subject": "ABC.ABC Windows"
                   }
                 }
               }
@@ -2585,18 +2585,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\CRSJO-LH2WJ4J3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\CRSJO-LH2WJ4J3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "ntoskrnl.exe",
                 "pid": "4"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "SYSTEM"
               }
             },
@@ -2610,7 +2610,7 @@
             ],
             "src": {
               "resource": {
-                "id": "GUID:dev-00000000"
+                "id": "GUID:ABC-0000000"
               }
             },
             "target": {
@@ -2668,8 +2668,8 @@
               "eventTimestamp": "2022-11-02T21:54:36Z",
               "eventType": "FILE_UNCATEGORIZED",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2075",
               "vendorName": "DigitalGuardian"
             },
@@ -2677,8 +2677,8 @@
               "tls": {
                 "server": {
                   "certificate": {
-                    "issuer": "example.org Windows Production PCA 2011",
-                    "subject": "example.org Windows"
+                    "issuer": "ABC.ABC Windows Production PCA 2011",
+                    "subject": "ABC.ABC Windows"
                   }
                 }
               }
@@ -2688,18 +2688,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
                 "hardware": [
                   {
                     "model": "kbg40zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
-                "hostname": "example.org\\PHCORPLFLQCMN3"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\PHCORPLFLQCMN3",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "explorer.exe",
                 "parentProcess": {
@@ -2708,8 +2708,8 @@
                 "pid": "14492"
               },
               "user": {
-                "companyName": "example.org",
-                "userid": "EID-XXXXX"
+                "companyName": "ABC.ABC",
+                "userid": "ABCABCABC"
               }
             },
             "securityResult": [
@@ -2722,17 +2722,17 @@
             ],
             "src": {
               "file": {
-                "fullPath": "c:\\users\\ABCABCABC\\onedrive - example.org\\ABCABC\\for research_updated_11.2.xlsx",
+                "fullPath": "c:\\users\\ABCABCABC\\onedrive - ABC.ABC\\ABCABC\\for research_updated_11.2.xlsx",
                 "mimeType": "xlsx"
               }
             },
             "target": {
-              "administrativeDomain": "example.org",
+              "administrativeDomain": "ABC.ABC",
               "asset": {
                 "hardware": [
                   {
                     "model": "kbg40zns256g nvme ABCABC 256gb",
-                    "serialNumber": "SN-PLACEHOLDER."
+                    "serialNumber": "ABCABCABC."
                   }
                 ],
                 "mac": [
@@ -2740,7 +2740,7 @@
                 ]
               },
               "file": {
-                "fullPath": "c:\\$recycle.bin\\s-1-5-21-1417001333-1682526488-839522115-2125045\\$ri5rjt4.xlsx",
+                "fullPath": "c:\\$recycle.bin\\s-1-1-11-1111111111-1111111111-111111111-1111111\\$ri5rjt4.xlsx",
                 "mimeType": "xlsx"
               },
               "mac": [
@@ -2784,8 +2784,8 @@
               "eventTimestamp": "2022-11-02T21:42:19Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2130",
               "vendorName": "DigitalGuardian"
             },
@@ -2794,18 +2794,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USRSP-MASTERCAM"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USRSP-MASTERCAM",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "ntoskrnl.exe",
                 "pid": "4"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "SYSTEM"
               }
             },
@@ -2819,7 +2819,7 @@
             ],
             "src": {
               "resource": {
-                "id": "GUID:dev-00000000"
+                "id": "GUID:ABC-0000000"
               }
             },
             "target": {
@@ -2869,8 +2869,8 @@
               "eventTimestamp": "2022-11-02T21:47:01Z",
               "eventType": "SCAN_PROCESS",
               "logType": "DIGITALGUARDIAN_DLP",
-              "productLogId": "dev-00000000",
-              "productName": "example.org® windows® operating system",
+              "productLogId": "ABC-0000000",
+              "productName": "ABC.ABC® windows® operating system",
               "productVersion": "10.0.19041.2130",
               "vendorName": "DigitalGuardian"
             },
@@ -2879,18 +2879,18 @@
             },
             "principal": {
               "asset": {
-                "assetId": "MachineId:dev-00000000",
+                "assetId": "MachineId:ABC-0000000",
                 "category": "Windows",
-                "hostname": "example.org\\USMTNL-9V9N8Y2"
+                "hostname": "ABC.ABC\\ABCABCABC"
               },
-              "assetId": "MachineId:dev-00000000",
-              "hostname": "example.org\\USMTNL-9V9N8Y2",
+              "assetId": "MachineId:ABC-0000000",
+              "hostname": "ABC.ABC\\ABCABCABC",
               "process": {
                 "commandLine": "ntoskrnl.exe",
                 "pid": "4"
               },
               "user": {
-                "companyName": "example.org",
+                "companyName": "ABC.ABC",
                 "userid": "SYSTEM"
               }
             },
@@ -2904,7 +2904,7 @@
             ],
             "src": {
               "resource": {
-                "id": "GUID:dev-00000000"
+                "id": "GUID:ABC-0000000"
               }
             },
             "target": {
@@ -2940,11 +2940,11 @@
         "idm": {
           "readOnlyUdm": {
             "additional": {
-              "Configuration": "Deacero Base_26FEB25_0631",
+              "Configuration": "ABCABCABC",
               "EventType": "Stopped",
-              "Host Product": "example.org Word",
+              "Host Product": "ABC.ABC Word",
               "Item Type": "Document",
-              "Machine Name": "100ABCVERA",
+              "Machine Name": "ABCABCABC",
               "OS": "Windows 10 Enterprise  (64-bit) [10.0.26100.0]",
               "Product Edition": "Professional"
             },
@@ -2953,7 +2953,7 @@
               "eventType": "STATUS_UPDATE",
               "logType": "DIGITALGUARDIAN_DLP",
               "productLogId": "1003",
-              "productName": "Titus Classification for Office",
+              "productName": "ABCABCABC Classification for Office",
               "productVersion": "24.1.2502.1",
               "vendorName": "DigitalGuardian"
             },
@@ -2984,7 +2984,7 @@
                   },
                   {
                     "key": "Machine",
-                    "value": "100JABCVERA"
+                    "value": "ABCABCABC"
                   }
                 ],
                 "severity": "INFORMATIONAL"
@@ -3002,13 +3002,13 @@
             "additional": {
               "Classification": "PR",
               "Classification Value": "PR",
-              "Configuration": "Deacero Base_26FEB25_0631",
+              "Configuration": "ABCABCABC",
               "EventType": "CustomXHeader",
               "Host Product": "abclook",
               "Host Product Version": "16.0.0.18526",
-              "ID": "dev-00000000",
+              "ID": "ABC-0000000",
               "Item Type": "MeetingRequestItem",
-              "Machine Name": "100LABC",
+              "Machine Name": "ABCABCABC",
               "OS": "Windows 10 Enterprise  (64-bit) [10.0.18363.0]",
               "Product Edition": "Professional"
             },
@@ -3017,7 +3017,7 @@
               "eventType": "STATUS_UPDATE",
               "logType": "DIGITALGUARDIAN_DLP",
               "productLogId": "2200",
-              "productName": "Titus Message Classification",
+              "productName": "ABCABCABC Message Classification",
               "productVersion": "24.1.2502.1",
               "vendorName": "DigitalGuardian"
             },
@@ -3039,7 +3039,7 @@
                 "1.1.1.1"
               ],
               "platform": "WINDOWS",
-              "url": "http://www.titus.com/",
+              "url": "http://www.ABCABCABC.com/",
               "user": {
                 "attribute": {
                   "labels": [
@@ -3065,7 +3065,7 @@
                   },
                   {
                     "key": "Machine",
-                    "value": "10ABCABC"
+                    "value": "ABCABCABC"
                   }
                 ],
                 "severity": "INFORMATIONAL"
@@ -3077,7 +3077,7 @@
                   "labels": [
                     {
                       "key": "RecipientName_Resource",
-                      "value": "Corp1-Acero"
+                      "value": "ABCABCABC"
                     }
                   ]
                 }
@@ -3107,13 +3107,13 @@
               "Attachment_Name6": "image006.png",
               "Classification": "PR",
               "Classification Value": "PR",
-              "Configuration": "Deacero Base_26FEB25_0631",
+              "Configuration": "ABCABCABC",
               "EventType": "SetClassificationWarning",
               "Host Product": "abclook",
               "Host Product Version": "16.0.0.18429",
-              "ID": "dev-00000000",
+              "ID": "ABC-0000000",
               "Item Type": "MailItem",
-              "Machine Name": "100GABCABC",
+              "Machine Name": "ABCABCABC",
               "OS": "Windows 10 Enterprise  (64-bit) [10.0.22000.0]",
               "Product Edition": "Professional",
               "RecipientName_CC_10": "ABCABCABC",
@@ -3130,7 +3130,7 @@
               "eventType": "STATUS_UPDATE",
               "logType": "DIGITALGUARDIAN_DLP",
               "productLogId": "2311",
-              "productName": "Titus Message Classification",
+              "productName": "ABCABCABC Message Classification",
               "productVersion": "24.1.2502.1",
               "vendorName": "DigitalGuardian"
             },
@@ -3162,13 +3162,13 @@
                 "1.1.1.1"
               ],
               "platform": "WINDOWS",
-              "url": "http://www.titus.com/",
+              "url": "http://www.ABCABCABC.com/",
               "user": {
                 "attribute": {
                   "labels": [
                     {
                       "key": "RecipientName_TO",
-                      "value": "ABCABC  SOC"
+                      "value": "ABCABCABC"
                     },
                     {
                       "key": "RecipientName_TO",
@@ -3192,7 +3192,7 @@
                   },
                   {
                     "key": "Machine",
-                    "value": "100GABCABC"
+                    "value": "ABCABCABC"
                   }
                 ]
               }
