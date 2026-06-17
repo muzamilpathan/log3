@@ -43,7 +43,7 @@
             },
             "network": {
               "applicationProtocol": "RDP",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -179,7 +179,7 @@
             },
             "network": {
               "sessionDuration": "21332s",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -317,7 +317,7 @@
               "vendorName": "Citrix"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -469,7 +469,7 @@
             },
             "network": {
               "sessionDuration": "12692s",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -599,7 +599,7 @@
               "vendorName": "Citrix"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -723,10 +723,10 @@
             },
             "network": {
               "http": {
-                "userAgent": "token-placeholder"
+                "userAgent": "token-maksed"
               },
               "sessionDuration": "30038s",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -836,10 +836,10 @@
             },
             "network": {
               "http": {
-                "userAgent": "token-placeholder"
+                "userAgent": "token-maksed"
               },
               "sessionDuration": "21546s",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -955,10 +955,10 @@
             },
             "network": {
               "http": {
-                "userAgent": "token-placeholder"
+                "userAgent": "token-maksed"
               },
               "sessionDuration": "12640s",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -1059,7 +1059,7 @@
               "vendorName": "Citrix"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -1150,10 +1150,10 @@
             },
             "network": {
               "http": {
-                "userAgent": "token-placeholder"
+                "userAgent": "token-maksed"
               },
               "sessionDuration": "19902s",
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",
@@ -1292,9 +1292,9 @@
             },
             "network": {
               "http": {
-                "userAgent": "token-placeholder"
+                "userAgent": "token-maksed"
               },
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "administrativeDomain": "ABCABCABC",

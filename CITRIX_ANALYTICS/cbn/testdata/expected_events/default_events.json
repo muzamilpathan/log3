@@ -21,7 +21,7 @@
               "vendorName": "CITRIX_ANALYTICS"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
               "asset": {
@@ -74,10 +74,10 @@
               "vendorName": "CITRIX_ANALYTICS"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "domain-maksed",
               "asset": {
                 "hostname": "dev-00000000",
                 "ip": [
@@ -122,7 +122,7 @@
               "logType": "CITRIX_ANALYTICS",
               "productDeploymentId": "ABCABCABC",
               "productName": "Citrix Virtual Apps and Desktops",
-              "urlBackToProduct": "https://ABCABCABC/user/token-placeholder",
+              "urlBackToProduct": "https://ABCABCABC/user/token-maksed",
               "vendorName": "CITRIX_ANALYTICS"
             },
             "principal": {
@@ -272,10 +272,10 @@
               "vendorName": "CITRIX_ANALYTICS"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "domain-maksed",
               "asset": {
                 "hostname": "dev-00000000",
                 "ip": [
@@ -355,10 +355,10 @@
               "vendorName": "CITRIX_ANALYTICS"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "domain-maksed",
               "asset": {
                 "hostname": "dev-00000000",
                 "ip": [
@@ -420,10 +420,10 @@
               "vendorName": "CITRIX_ANALYTICS"
             },
             "network": {
-              "sessionId": "token-placeholder"
+              "sessionId": "token-maksed"
             },
             "principal": {
-              "administrativeDomain": "domain-placeholder",
+              "administrativeDomain": "domain-maksed",
               "asset": {
                 "hostname": "dev-00000000",
                 "ip": [
